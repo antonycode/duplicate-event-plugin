@@ -1,0 +1,8 @@
+[
+  {
+    "locale": "en",
+    "shortcuts": {},
+    "title": "Duplicate Event Plugin",
+    "description": "Capture form field plugin to duplicate an existing event into a new, unsaved event form"
+  }
+]

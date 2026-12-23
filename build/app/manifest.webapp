@@ -1,0 +1,22 @@
+{
+  "appType": "APP",
+  "short_name": "duplicate-event-plugin",
+  "name": "Duplicate Event Plugin",
+  "description": "Capture form field plugin to duplicate an existing event into a new, unsaved event form",
+  "version": "1.0.4",
+  "launch_path": "index.html",
+  "plugin_launch_path": "plugin.html",
+  "default_locale": "en",
+  "activities": {
+    "dhis": {
+      "href": "*"
+    }
+  },
+  "icons": {
+    "48": "dhis2-app-icon.png"
+  },
+  "manifest_generated_at": "Mon Nov 30 2026 06:20:28 GMT+0200 (South Africa Standard Time)",
+  "display": "standalone",
+  "theme_color": "#ffffff",
+  "background_color": "#ffffff"
+}

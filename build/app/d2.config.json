@@ -1,0 +1,11 @@
+{
+  "type": "app",
+  "name": "duplicate-event-plugin",
+  "title": "Duplicate Event Plugin",
+  "description": "Capture form field plugin to duplicate an existing event into a new, unsaved event form",
+  "version": "1.0.4",
+  "entryPoints": {
+    "app": "index.html",
+    "plugin": "plugin.html"
+  }
+}
